@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kung Fu Panda 3</title>
+    <style>
+        .poster1 {
+            width: 200px;
+            height: auto;
+            border-radius: 12px;
+            
+        }
+        .topo {
+            display: grid;
+            place-items: center;
+        
+        }
+        .titulo {
+            background-color: rgb(23, 104, 23);
+            width: 100vw;              /* Ocupa exatamente 100% da largura da tela */
+            padding: 20px 0;
+        }
+        .titulo h4 {
+            text-align: center;
+        }
+        .duracao , .estudio , .pais , .ano {
+            text-align: center;
+            background-color: rgb(193, 192, 192);
+            border-radius: 10px;
+            border: 2px solid rgb(23, 23, 23);
+        }
+        .extras {
+            display: flex;            
+            justify-content: map; 
+            flex-direction: row;       /* Garante que fiquem lado a lado */
+            justify-content: center;
+            gap: 20px;
+        }
+        .img-estudio , .img-eua {
+            width: 70px;
+            height: auto;
+        }
+        .meio img {
+            width: 70px;
+            height: auto;
+        }
+        .lista-personagens {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            list-style-type: none;
+            gap: 15px;
+            padding: 15px;
+            
+        }
+        .po , .li-shan , .ping , .shifu , .oogway , .kai , .tigresa , .mantis , .garca {
+            background-color: rgb(201, 201, 201);
+            border-radius: 12px;
+            border: 2px solid rgb(23, 23, 23);
+            width: max-content;
+            
+        }
+        .personagens {
+            display: flex;
+            justify-content: center;
+            text-align: center;
+            
+        }
+        .sinopse {
+            text-align: center;
+            background-color: rgb(201, 201, 201);
+            border: 2px solid rgb(23, 23, 23);
+        }
+        .sobre-vilao {
+            background-color: rgb(35, 155, 35);
+            justify-content: center;
+            text-align: center;
+        }
+        .img-kai {
+            display: flex;
+        }
+        .meio , .topo {
+            background-color: rgb(87, 124, 204);
+        }
+        .botao {
+            display: block;
+            justify-content: center;
+            text-align: center;
+                        
+        }
+        .botao-sobre {
+            width: 50px;
+            height: 50px;
+            cursor: pointer;
+            text-decoration: none;
+            color: inherit;
+            display: inline-flex;    
+            justify-content: center; 
+            align-items: center;
+        }
+        .sobre-vilao img {
+            border-radius: 15px;
+            width: 80px;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="body">
+        <div class="topo">
+            <div class="titulo">
+                <h4>Kung Fu Panda 3</h4>
+            </div>
+            <img src="Imagens/posterwebp.webp" alt="" class="poster1">
+        </div>
+        <div class="meio">
+                <div class="extras">
+                    <div class="duracao">
+                        <h4>Duração:</h4>
+                        <p>1hora e 35 min</p>
+                    </div>
+                    <div class="estudio">
+                        <h4>Estúdio</h4>
+                        <p>Dreamworks</p>
+                        <img src="Imagens/DreamWorks.webp" alt="" class="img-estudio">
+                    </div>
+                    <div class="pais">
+                        <h4>País de Origem:</h4>
+                        <p>EUA</p>
+                        <img src="Imagens/EUA.webp" alt="" class="img-eua">
+                    </div>
+                    <div class="ano">
+                        <h4>Ano de Lançamento</h4>
+                        <p>2016</p>
+                    </div>
+                </div>
+                <div class="sinopse">
+                    <h4>Sinopse:</h4>
+                    <p>Depois de reencontrar o pai biológico, Po precisa treinar os moradores de um vilarejo repleto de pandas atrapalhados e ajudá-los a derrotar um perigoso e malvado vilão.</p>
+                </div>
+                <div class="personagens">
+                    <ul class="lista-personagens">
+                        <div class="po">
+                            <li><h4>Po</h4></li>
+                            <img src="Imagens/po.webp" alt="" class="img-po">
+                            <br><p>Jack Black <br>Lúcio Mauro Filho</p>
+                        </div>
+                        <div class="li-shan">
+                            <li><h4>Li Shan</h4></li>
+                            <img src="Imagens/Li_Shan.webp" alt="" class="img-li-shan">
+                            <br><p> Bryan Cranston <br>Anderson Coutinho</p>
+                        </div>
+                        <div class="ping">
+                            <li><h4>Sr. Ping</h4></li>
+                            <br><img src="Imagens/Sr._Ping.webp" alt="img_ping">
+                            <br><p>James Hong <br>Pietro Mário</p>
+                        </div>
+                        <div class="shifu">
+                            <li><h4>Mestre Shifu</h4></li>
+                            <img src="Imagens/Mestre_Shifu.webp" alt="" class="img-shifu">
+                            <br><p>Dustin Hoffman <br>Leonardo Camillo</p>
+                        </div>
+                        <div class="oogway">
+                            <li><h4>Mestre Oogway</h4></li>
+                            <img src="Imagens/Oogway.webp" alt="" class="img-oogway">
+                            <br><p>Randall Duk Kim <br>Carlos Gesteira</p>
+                        </div>
+                        <div class="kai">
+                            <li><h4>Kai</h4></li>
+                            <img src="Imagens/Kai.webp" alt="" class="img-kai">
+                            <br><p>J.K. Simmons <br>Leonardo José</p>
+                        </div>
+                        <div class="tigresa">
+                            <li><h4>Tigresa</h4></li>
+                            <img src="Imagens/Tigresa.webp" alt="" class="img-tigresa">
+                            <br><p>Angelina Jolie <br>Maíra Góes</p>
+                        </div>
+                        <div class="mantis">
+                            <li><h4>Louva-a-Deus</h4></li>
+                            <img src="Imagens/louva-a-deus.webp" alt="" class="img-mantis">
+                            <br><p>Seth Rogen <br>Marco Ribeiro/p>
+                        </div>
+                        <div class="garca">
+                            <li><h4>Garça</h4></li>
+                            <img src="Imagens/Garca.webp" alt="" class="img-garca">
+                            <br><p>David Cross <br>Philippe Maia</p>
+                        </div>
+                    </ul>
+                </div>
+                
+                <div class="sobre-vilao">
+                    <h4>Sobre o Vilão do Filme</h4>
+                    <div class="imgs-kai">
+                        <img src="Imagens/Kai_Profile.webp" alt="" class="imgkai1">
+                        <img src="Imagens/Kai_Profile2.webp" alt=""class="imgkai2">
+                        <img src="Imagens/Kai_Profile3.jpg" alt="" class="imgkai3">
+                    </div>
+                    <p>Ele era um guerreiro e o general de uma exército, que ele liderou ao lado de seu irmão de armas, Oogway. O.
+                        Kai lutava ao lado de Oogway como melhores amigos, mas depois que aprendeu a roubar o o chi dos outros, Oogway o baniu para o Reino Espiritual.</p>
+                </div>
+        </div>
+        <div class="botao">
+            <button><a href="https://kungfupanda.fandom.com/wiki/Kung_Fu_Panda_3" class="botao-sobre" target="_blank">Sobre</a></button>
+
+        </div>
+    </div>
+</body>
+</html>
